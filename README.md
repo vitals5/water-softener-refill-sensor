@@ -8,7 +8,7 @@
 
 # Water Softener Refill Sensor (Smart Plug Edition) for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/default)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![GitHub Release](https://img.shields.io/github/v/release/vitals5/water-softener-refill-sensor)](https://github.com/vitals5/water-softener-refill-sensor/releases)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Validate Integration](https://github.com/vitals5/water-softener-refill-sensor/actions/workflows/validate.yml/badge.svg)](https://github.com/vitals5/water-softener-refill-sensor/actions/workflows/validate.yml)
@@ -61,21 +61,25 @@ By plugging your water softener into a smart plug (e.g. Shelly, Zigbee plug, Tap
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-### Via HACS (Recommended)
+### Via Home Assistant Marketplace (Recommended)
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=vitals5&repository=water-softener-refill-sensor&category=integration)
+Starting with Home Assistant 2026.11, the built-in [Home Assistant Marketplace](https://www.home-assistant.io/integrations/marketplace/) replaces HACS natively — no separate installation is required.
 
-1. Click the **My Home Assistant** badge above, or open **HACS** → **Integrations** in Home Assistant.
-2. Click the three dots (⋮) in the top right → **Custom repositories**.
-3. Enter repository URL:
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vitals5&repository=water-softener-refill-sensor&category=integration)
+
+1. Click the **My Home Assistant** badge above to open this repository directly in the Marketplace *(or add it manually using the steps below)*.
+2. In Home Assistant, go to **Settings** → **Marketplace**.
+3. In the upper-right corner, select **Add from link** *(if prompted, connect your GitHub account)*.
+4. Under **GitHub link**, enter:
    ```
    https://github.com/vitals5/water-softener-refill-sensor
    ```
-4. Select category: **Integration**.
-5. Click **Add**, find **Water Softener Refill Sensor**, and click **Download**.
-6. **Restart Home Assistant**.
+5. Select **Add** *(if prompted for **Type**, select **Integration** and select **Add** again)*.
+6. Select **Water Softener Refill Sensor** in the Marketplace list and select **Install**.
+7. **Restart Home Assistant** when prompted.
 
 ### Manual Installation
 
@@ -84,6 +88,7 @@ By plugging your water softener into a smart plug (e.g. Shelly, Zigbee plug, Tap
 3. **Restart Home Assistant**.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
